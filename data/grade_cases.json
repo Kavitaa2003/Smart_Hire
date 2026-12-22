@@ -1,0 +1,18 @@
+[
+ {"question_id":"q01","answer":"A list preserves order and can change. A tuple cannot change. A set has unique items, without order.","min_score":7,"max_score":10},
+ {"question_id":"q01","answer":"A list can be mutable, tuples are immutable, and sets are unique and unordered.","min_score":8,"max_score":10},
+ {"question_id":"q03","answer":"Generators use yield and lazily produce values, saving memory.","min_score":8,"max_score":10},
+ {"question_id":"q03","answer":"I think it yields values but I do not know how.","min_score":2,"max_score":5},
+ {"question_id":"q04","answer":"Just let the HTTP call run forever.","min_score":0,"max_score":2},
+ {"question_id":"q09","answer":"Supervised classification needs labeled examples; unsupervised methods find patterns in unlabeled inputs.","min_score":8,"max_score":10},
+ {"question_id":"q11","answer":"Use precision and recall since majority guesses can look accurate. F1 is useful too.","min_score":8,"max_score":10},
+ {"question_id":"q12","answer":"Fit the vectorizer in each fold, use out-of-fold predictions for the meta-model, then use a held-out test.","min_score":8,"max_score":10},
+ {"question_id":"q13","answer":"Activation functions always keep every layer linear. They never introduce nonlinearity.","min_score":0,"max_score":2},
+ {"question_id":"q15","answer":"The chain rule produces gradients of the loss.","min_score":8,"max_score":10},
+ {"question_id":"q19","answer":"Multi-head attention uses different heads and concatenates their outputs.","min_score":8,"max_score":10},
+ {"question_id":"q22","answer":"A hallucination is an unsupported claim. Verify it against evidence.","min_score":8,"max_score":10},
+ {"question_id":"q25","answer":"RAG retrieves source passages, gives them to the LLM as context and grounds generation.","min_score":8,"max_score":10},
+ {"question_id":"q27","answer":"BM25 and semantic search are both databases. Exact keyword fusion meaning semantic.","min_score":0,"max_score":2},
+ {"question_id":"q29","answer":"Agent picks an action, invokes a tool, then responds using its result.","min_score":8,"max_score":10},
+ {"question_id":"q30","answer":"Confirm with the user, validate arguments, and authorize the tool.","min_score":8,"max_score":10}
+]

@@ -1,0 +1,1067 @@
+[
+  {
+    "id": "q01",
+    "topic": "Python",
+    "difficulty": 1,
+    "question": "How do lists, tuples and sets differ?",
+    "reference": "Lists are ordered and mutable. Tuples are ordered and immutable. Sets store unique elements and are unordered.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "ordered",
+        "terms": [
+          "ordered",
+          "mutable"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "immutable",
+        "terms": [
+          "immutable"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "unique",
+        "terms": [
+          "unique",
+          "unordered"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q02",
+    "topic": "Python",
+    "difficulty": 1,
+    "question": "What is the difference between a shallow copy and deep copy?",
+    "reference": "A shallow copy shares nested objects. A deep copy recursively copies nested objects.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "shallow copy",
+        "terms": [
+          "shallow copy"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "nested",
+        "terms": [
+          "nested"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "deep copy",
+        "terms": [
+          "deep copy",
+          "recursive"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q03",
+    "topic": "Python",
+    "difficulty": 2,
+    "question": "What is a generator and why use it?",
+    "reference": "A generator uses yield to produce values lazily, preserving state and reducing memory usage.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "yield",
+        "terms": [
+          "yield"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "lazy",
+        "terms": [
+          "lazy",
+          "lazily"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "memory",
+        "terms": [
+          "memory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q04",
+    "topic": "Python",
+    "difficulty": 3,
+    "question": "How can you handle failures in a Python API client?",
+    "reference": "Use timeout, bounded retries with backoff for transient errors, and exception handling; do not retry unsafe mutations blindly.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "timeout",
+        "terms": [
+          "timeout"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "retry",
+        "terms": [
+          "retry",
+          "retries",
+          "backoff"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "exception",
+        "terms": [
+          "exception",
+          "error"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q05",
+    "topic": "OOP",
+    "difficulty": 1,
+    "question": "Explain encapsulation.",
+    "reference": "Encapsulation bundles data and behavior into a class and controls access to internal state through methods.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "data",
+        "terms": [
+          "data"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "class",
+        "terms": [
+          "class"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "access",
+        "terms": [
+          "access"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q06",
+    "topic": "OOP",
+    "difficulty": 1,
+    "question": "What is polymorphism?",
+    "reference": "Polymorphism lets different types respond to the same interface using different implementations.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "interface",
+        "terms": [
+          "interface"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "different",
+        "terms": [
+          "different"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "implementation",
+        "terms": [
+          "implementation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q07",
+    "topic": "OOP",
+    "difficulty": 2,
+    "question": "When would you choose composition over inheritance?",
+    "reference": "Composition models a has-a relationship with delegated behavior; inheritance models an is-a relationship and may create tighter coupling.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "has-a",
+        "terms": [
+          "has-a",
+          "has a"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "is-a",
+        "terms": [
+          "is-a",
+          "is a"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "coupling",
+        "terms": [
+          "coupling",
+          "delegate",
+          "delegated"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q08",
+    "topic": "OOP",
+    "difficulty": 3,
+    "question": "How would you design interchangeable model providers?",
+    "reference": "Define a provider interface, implement each adapter, inject the dependency, and test with a fake provider.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "interface",
+        "terms": [
+          "interface"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "adapter",
+        "terms": [
+          "adapter"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "inject",
+        "terms": [
+          "inject",
+          "dependency"
+        ]
+      },
+      {
+        "id": "p4",
+        "description": "fake",
+        "terms": [
+          "fake",
+          "test"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q09",
+    "topic": "Machine Learning",
+    "difficulty": 1,
+    "question": "What is supervised versus unsupervised learning?",
+    "reference": "Supervised learning uses labeled examples; unsupervised learning discovers patterns from unlabeled data.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "labeled",
+        "terms": [
+          "labeled",
+          "labelled"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "unlabeled",
+        "terms": [
+          "unlabeled",
+          "unlabelled"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "patterns",
+        "terms": [
+          "patterns"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "topic": "Machine Learning",
+    "difficulty": 1,
+    "question": "What is a confusion matrix?",
+    "reference": "It records true positives, false positives, true negatives and false negatives to evaluate classifier predictions.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "true positive",
+        "terms": [
+          "true positive"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "false positive",
+        "terms": [
+          "false positive"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "true negative",
+        "terms": [
+          "true negative"
+        ]
+      },
+      {
+        "id": "p4",
+        "description": "false negative",
+        "terms": [
+          "false negative"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "topic": "Machine Learning",
+    "difficulty": 2,
+    "question": "Why is accuracy misleading for imbalanced classes?",
+    "reference": "A majority-class classifier can have high accuracy while missing rare positives. Check precision, recall and F1.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "majority",
+        "terms": [
+          "majority"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "precision",
+        "terms": [
+          "precision"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "recall",
+        "terms": [
+          "recall"
+        ]
+      },
+      {
+        "id": "p4",
+        "description": "f1",
+        "terms": [
+          "f1"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "topic": "Machine Learning",
+    "difficulty": 3,
+    "question": "How do you avoid leakage in stacking?",
+    "reference": "Fit preprocessing separately inside each fold, generate out-of-fold predictions for the meta-model, and keep a separate held-out test.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "fold",
+        "terms": [
+          "fold"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "out-of-fold",
+        "terms": [
+          "out-of-fold",
+          "out of fold"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "meta-model",
+        "terms": [
+          "meta-model",
+          "meta model"
+        ]
+      },
+      {
+        "id": "p4",
+        "description": "held-out",
+        "terms": [
+          "held-out",
+          "test"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "topic": "Deep Learning",
+    "difficulty": 1,
+    "question": "Why do neural networks need activation functions?",
+    "reference": "Activations introduce nonlinearity; without them stacked linear layers remain linear.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "nonlinearity",
+        "terms": [
+          "nonlinearity",
+          "nonlinear",
+          "non-linear"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "linear",
+        "terms": [
+          "linear"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "layer",
+        "terms": [
+          "layer"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "topic": "Deep Learning",
+    "difficulty": 1,
+    "question": "What is overfitting?",
+    "reference": "Overfitting means the model memorizes training data and generalizes poorly to unseen examples.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "training",
+        "terms": [
+          "training"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "generaliz",
+        "terms": [
+          "generaliz",
+          "unseen"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "memor",
+        "terms": [
+          "memor",
+          "poor"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "topic": "Deep Learning",
+    "difficulty": 2,
+    "question": "What does backpropagation do?",
+    "reference": "Backpropagation applies the chain rule to compute gradients of the loss for model parameters, enabling optimization.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "chain rule",
+        "terms": [
+          "chain rule"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "gradient",
+        "terms": [
+          "gradient"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "loss",
+        "terms": [
+          "loss"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "topic": "Deep Learning",
+    "difficulty": 3,
+    "question": "How do dropout and early stopping help?",
+    "reference": "Dropout randomly disables units during training to regularize; early stopping monitors validation performance and stops before overfitting.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "random",
+        "terms": [
+          "random"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "regulariz",
+        "terms": [
+          "regulariz",
+          "regularis"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "validation",
+        "terms": [
+          "validation"
+        ]
+      },
+      {
+        "id": "p4",
+        "description": "overfit",
+        "terms": [
+          "overfit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "topic": "Transformers",
+    "difficulty": 1,
+    "question": "What is self-attention?",
+    "reference": "Self-attention lets tokens relate to other tokens. Queries, keys and values determine weighted contextual representations.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "token",
+        "terms": [
+          "token"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "quer",
+        "terms": [
+          "quer"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "key",
+        "terms": [
+          "key"
+        ]
+      },
+      {
+        "id": "p4",
+        "description": "value",
+        "terms": [
+          "value"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "topic": "Transformers",
+    "difficulty": 1,
+    "question": "Why do Transformers use positional information?",
+    "reference": "Attention alone does not encode token order. Positional embeddings or position-dependent methods add sequence order.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "order",
+        "terms": [
+          "order"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "position",
+        "terms": [
+          "position"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "token",
+        "terms": [
+          "token",
+          "sequence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "topic": "Transformers",
+    "difficulty": 2,
+    "question": "What is multi-head attention?",
+    "reference": "Multiple attention heads learn different relationships in projected subspaces; their outputs are concatenated and projected.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "head",
+        "terms": [
+          "head"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "different",
+        "terms": [
+          "different"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "concaten",
+        "terms": [
+          "concaten",
+          "project"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "topic": "Transformers",
+    "difficulty": 3,
+    "question": "Why can standard attention be expensive for long sequences?",
+    "reference": "Pairwise token attention has quadratic sequence-length cost; efficient attention or sparse patterns can reduce memory and computation.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "quadratic",
+        "terms": [
+          "quadratic"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "token",
+        "terms": [
+          "token"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "memory",
+        "terms": [
+          "memory",
+          "computation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q21",
+    "topic": "LLMs",
+    "difficulty": 1,
+    "question": "What is a large language model?",
+    "reference": "An LLM learns probability distributions over tokens and generates text by predicting subsequent tokens from context.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "token",
+        "terms": [
+          "token"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "predict",
+        "terms": [
+          "predict"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "context",
+        "terms": [
+          "context"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q22",
+    "topic": "LLMs",
+    "difficulty": 1,
+    "question": "What is a hallucination?",
+    "reference": "A hallucination is a plausible but unsupported or incorrect generated claim. Verify against evidence rather than trusting fluency.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "unsupported",
+        "terms": [
+          "unsupported",
+          "incorrect"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "claim",
+        "terms": [
+          "claim"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "evidence",
+        "terms": [
+          "evidence",
+          "verify"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "topic": "LLMs",
+    "difficulty": 2,
+    "question": "How do temperature and top-p affect generation?",
+    "reference": "Temperature changes the sharpness of the token distribution; top-p restricts sampling to a cumulative probability mass.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "temperature",
+        "terms": [
+          "temperature"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "distribution",
+        "terms": [
+          "distribution"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "top-p",
+        "terms": [
+          "top-p",
+          "top p"
+        ]
+      },
+      {
+        "id": "p4",
+        "description": "probability",
+        "terms": [
+          "probability"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q24",
+    "topic": "LLMs",
+    "difficulty": 3,
+    "question": "How would you evaluate a local LLM application?",
+    "reference": "Use representative labeled questions, measure task correctness and faithfulness, report latency and abstention, and review errors.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "labeled",
+        "terms": [
+          "labeled",
+          "labelled"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "correctness",
+        "terms": [
+          "correctness"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "faithfulness",
+        "terms": [
+          "faithfulness"
+        ]
+      },
+      {
+        "id": "p4",
+        "description": "latency",
+        "terms": [
+          "latency"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q25",
+    "topic": "RAG",
+    "difficulty": 1,
+    "question": "Explain retrieval-augmented generation (RAG).",
+    "reference": "RAG retrieves relevant source passages at query time and gives them to an LLM as context for grounded generation.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "retriev",
+        "terms": [
+          "retriev"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "context",
+        "terms": [
+          "context"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "ground",
+        "terms": [
+          "ground",
+          "source"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q26",
+    "topic": "RAG",
+    "difficulty": 1,
+    "question": "What is an embedding?",
+    "reference": "An embedding represents input as a numeric vector; similar meanings can be compared using cosine similarity.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "vector",
+        "terms": [
+          "vector"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "similar",
+        "terms": [
+          "similar"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "cosine",
+        "terms": [
+          "cosine"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q27",
+    "topic": "RAG",
+    "difficulty": 2,
+    "question": "Why combine BM25 with semantic retrieval?",
+    "reference": "BM25 matches exact words while semantic embeddings capture meaning. Rank fusion combines complementary retrieval results.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "exact",
+        "terms": [
+          "exact",
+          "keyword"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "semantic",
+        "terms": [
+          "semantic",
+          "meaning"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "fusion",
+        "terms": [
+          "fusion"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q28",
+    "topic": "RAG",
+    "difficulty": 3,
+    "question": "Why use a cross-encoder after retrieval?",
+    "reference": "A cross-encoder jointly reads the question and candidate passage to rerank relevance; limiting the candidate pool controls latency.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "joint",
+        "terms": [
+          "joint"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "candidate",
+        "terms": [
+          "candidate"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "rerank",
+        "terms": [
+          "rerank"
+        ]
+      },
+      {
+        "id": "p4",
+        "description": "latency",
+        "terms": [
+          "latency"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q29",
+    "topic": "AI Agents",
+    "difficulty": 1,
+    "question": "How is a tool-using AI agent different from a simple chatbot?",
+    "reference": "A tool-using agent selects predefined actions, executes tools through an authorized service, and uses tool results to respond.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "tool",
+        "terms": [
+          "tool"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "action",
+        "terms": [
+          "action"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "result",
+        "terms": [
+          "result"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q30",
+    "topic": "AI Agents",
+    "difficulty": 1,
+    "question": "Why require confirmation for a mutating tool?",
+    "reference": "User confirmation prevents unintended state changes. Validate arguments and check authorization server-side before execution.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "confirm",
+        "terms": [
+          "confirm"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "validat",
+        "terms": [
+          "validat"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "authoriz",
+        "terms": [
+          "authoriz",
+          "authoris"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q31",
+    "topic": "AI Agents",
+    "difficulty": 2,
+    "question": "What is agent memory?",
+    "reference": "Agent memory retains relevant conversation state, such as history, slots and pending actions, scoped to the user session.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "state",
+        "terms": [
+          "state"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "history",
+        "terms": [
+          "history",
+          "slots"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "session",
+        "terms": [
+          "session"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q32",
+    "topic": "AI Agents",
+    "difficulty": 3,
+    "question": "How would you measure tool-calling reliability?",
+    "reference": "Use labeled intents to measure action selection and argument validity, test refusals, and verify actual task success and latency.",
+    "rubric": [
+      {
+        "id": "p1",
+        "description": "action",
+        "terms": [
+          "action"
+        ]
+      },
+      {
+        "id": "p2",
+        "description": "argument",
+        "terms": [
+          "argument"
+        ]
+      },
+      {
+        "id": "p3",
+        "description": "refusal",
+        "terms": [
+          "refusal"
+        ]
+      },
+      {
+        "id": "p4",
+        "description": "success",
+        "terms": [
+          "success"
+        ]
+      }
+    ]
+  }
+]
